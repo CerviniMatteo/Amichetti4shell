@@ -1,14 +1,32 @@
 \documentclass[aspectratio=169, 11pt]{beamer}
 
-% Packages
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{fontspec}
+
+% Use a color emoji font directly through fontspec.
+% HarfBuzz is required for the colored glyph tables (COLR/CPAL) used on Windows.
+\IfFontExistsTF{Segoe UI Emoji}{%
+    \newfontfamily\EmojiFont{Segoe UI Emoji}[Renderer=Harfbuzz]%
+}{\IfFontExistsTF{Noto Color Emoji}{%
+    \newfontfamily\EmojiFont{Noto Color Emoji}[Renderer=Harfbuzz]%
+}{\IfFontExistsTF{Apple Color Emoji}{%
+    \newfontfamily\EmojiFont{Apple Color Emoji}[Renderer=Harfbuzz]%
+}{\IfFontExistsTF{Twemoji Mozilla}{%
+    \newfontfamily\EmojiFont{Twemoji Mozilla}[Renderer=Harfbuzz]%
+}{%
+    \PackageError{Amichetti4Shell}{Nessun font emoji a colori trovato. Installa Segoe UI Emoji o Noto Color Emoji.}{}
+}}}}
+
+\newcommand{\emoji}[1]{{\EmojiFont #1}}
+
+% Emoji grande (usa \emojiSize se vuoi cambiare la dimensione in un punto solo)
+\newcommand{\emojiSize}{100}
+\newcommand{\emojiBig}[1]{{\fontsize{\emojiSize}{\emojiSize}\selectfont\emoji{#1}}}
+
 \usepackage{tikz}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{ragged2e}
-\usepackage{mwe} % fornisce example-image (solo per i test)
+\usepackage{mwe}
 
 \usetikzlibrary{positioning, calc}
 
@@ -32,14 +50,58 @@
 % ---------------------------------------------------------------
 % DA PERSONALIZZARE
 % ---------------------------------------------------------------
-\newcommand{\gameName}{Film/Serie TV spiegate male}
 
-% se l'immagine non esiste, usa un segnaposto invece di fermare la compilazione
-\newcommand{\safeImage}[1]{\edef\imgpath{#1}\expandafter\IfFileExists\expandafter{\imgpath}{\includegraphics[width=0.85\paperwidth,height=0.85\paperheight,keepaspectratio]{\imgpath}}{\includegraphics[width=0.85\paperwidth,height=0.85\paperheight,keepaspectratio]{example-image}}}
+\newcommand{\gameTitle}[1]{%
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture, overlay]
+    \node[
+        anchor=center,
+        align=center,
+        text width=0.85\paperwidth
+    ] at (current page.center) {%
+        {\fontsize{36}{42}\selectfont
+        \bfseries\color{DarkText}#1\par}
+        \vspace{8pt}
+        {\color{Accent}\rule{5cm}{3pt}}
+    };
+\end{tikzpicture}
+\end{frame}
+}
+
+% Dimensione emoji
+\renewcommand{\emojiSize}{2.5cm}
+
+% Safe image
+\newcommand{\safeImage}[1]{%
+    \edef\imgpath{#1}%
+    \expandafter\IfFileExists\expandafter{\imgpath}
+    {%
+        \includegraphics[
+            width=0.85\paperwidth,
+            height=0.85\paperheight,
+            keepaspectratio
+        ]{\imgpath}%
+    }{%
+        \includegraphics[
+            width=0.85\paperwidth,
+            height=0.85\paperheight,
+            keepaspectratio
+        ]{example-image}%
+    }%
+}
+
+
+% ---------------------------------------------------------------
+% GIOCO 1: FILM/SERIE TV SPIEGATE MALE
+%
+% 4 slide:
+% 1 -> primo indizio
+% 2 -> primo + secondo indizio
+% 3 -> primo + secondo + terzo indizio
+% 4 -> immagine
 % ---------------------------------------------------------------
 
-% Card: #1 = slide in cui compare (es. <2->), #2 = colore,
-%       #3 = xshift, #4 = distanza dal bordo alto, #5 = testo (grassetto)
+% Card
 \newcommand{\mycard}[5]{%
     \node#1[
         fill=#2,
@@ -55,56 +117,96 @@
     };
 }
 
-% ---------------------------------------------------------------
-% MANCHE: \manche{numero}{immagine}{card 1}{card 2}{card 3}
-% Crea 4 slide: card 1 -> card 1+2 -> card 1+2+3 -> solo immagine
-% ---------------------------------------------------------------
+% Manche gioco 1
 \newcommand{\manche}[5]{%
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture, overlay,
     drop shadow/.style={}]
 
-    % numero della manche, piccolo in basso a destra
+    % Numero manche
     \node[anchor=south east, inner sep=0pt]
         at ($(current page.south east)+(-0.5,0.35)$)
         {\small\bfseries\color{Accent}Manche #1};
 
-    % card sovrapposte (solo testo in grassetto)
+    % Indizi progressivi
     \mycard{<1-3>}{CardRed}{-0.6}{1.7}{#3}
     \mycard{<2-3>}{CardOrange}{0.6}{3.35}{#4}
     \mycard{<3>}{CardYellow}{1.6}{5.0}{#5}
 
-    % immagine (solo ultima slide)
+    % Immagine soluzione
     \node<4> at (current page.center) {\safeImage{#2}};
 
 \end{tikzpicture}
 \end{frame}
 }
 
-\begin{document}
+% ---------------------------------------------------------------
+% GIOCO 2: INDOVINA IL FILM CON LE EMOJI
+%
+% 4 slide:
+% 1 -> una emoji
+% 2 -> due emoji
+% 3 -> tre emoji
+% 4 -> immagine
+% ---------------------------------------------------------------
 
-% ---------- COPERTINA: solo il nome ----------
+\newcommand{\mancheEmoji}[5]{%
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture, overlay]
-    \node[anchor=center, align=center, text width=0.85\paperwidth]
-        at (current page.center) {%
-        {\fontsize{40}{46}\selectfont\bfseries\color{DarkText}\gameName\par}\vspace{8pt}
-        \centering
-        {\color{Accent}\rule{5cm}{3pt}}
-    };
+
+    % Numero manche
+    \node[anchor=south east, inner sep=0pt]
+        at ($(current page.south east)+(-0.5,0.35)$)
+        {\small\bfseries\color{Accent}Manche #1};
+
+    % Slide 1: una emoji
+    \node<1> at (current page.center)
+        {\emojiBig{#3}};
+
+    % Slide 2: due emoji
+    \node<2> at ($(current page.center)+(-2.5,0)$)
+        {\emojiBig{#3}};
+    \node<2> at ($(current page.center)+(2.5,0)$)
+        {\emojiBig{#4}};
+
+    % Slide 3: tre emoji
+    \node<3> at ($(current page.center)+(-4.5,0)$)
+        {\emojiBig{#3}};
+    \node<3> at (current page.center)
+        {\emojiBig{#4}};
+    \node<3> at ($(current page.center)+(4.5,0)$)
+        {\emojiBig{#5}};
+
+    % Slide 4: immagine soluzione
+    \node<4> at (current page.center)
+        {\safeImage{#2}};
+
 \end{tikzpicture}
 \end{frame}
+}
 
-% ---------- MANCHE ----------
+% ---------------------------------------------------------------
+% DOCUMENT
+% ---------------------------------------------------------------
+
+
+\begin{document}
+
+% ===============================================================
+% GIOCO 1: FILM/SERIE TV SPIEGATE MALE
+% ===============================================================
+
+\gameTitle{Film/Serie TV spiegate male}
+
 \manche{1}{images/1/interstellar.png}
     {Mio papà ha uno strano orologio svizzero}
-    {I miei colleghi stanno scappando da un onda alta 1.2km}
-    {Perchè questa manovra ci costerà 51 anni}
+    {I miei colleghi stanno scappando da un'onda alta 1.2 km}
+    {Perché questa manovra ci costerà 51 anni}
 
 \manche{2}{images/1/harry_potter.png}
     {I miei amici sono un po' rigidi}
     {Forse non dovrebbero guardare quegli strani riflessi}
-    {Perchè un basilisco li stà pietrificando, mannaggia a te Tom Riddle}
+    {Perché un basilisco li sta pietrificando, mannaggia a te Tom Riddle}
 
 \manche{3}{images/1/HIMUM.png}
     {Ci ritroviamo sempre nello stesso pub}
@@ -114,15 +216,38 @@
 \manche{4}{images/1/matrix.png}
     {In questo mondo tutto va al rallentatore}
     {Quelle maledette pallottole non mi colpiranno mai}
-    {Perché un negro mi ha offerto due pillole colorate: con quella blu, la storia finisce; con quella rossa, mi farà vedere quanto è profonda la tana del Bianconiglio}
+    {Perché un uomo mi ha offerto due pillole colorate: con quella blu, la storia finisce; con quella rossa, mi farà vedere quanto è profonda la tana del Bianconiglio}
 
 \manche{5}{images/1/boris.png}
-  {Questi tedeschi ci hanno rotto il cazzo}
-  {Un'offerta come questa non si può di certo rifiutare}
-  {Perché sul set c'è sempre il nostro pesciolino rosso Boris}
+    {Questi tedeschi ci hanno rotto il cazzo}
+    {Un'offerta come questa non si può di certo rifiutare}
+    {Perché sul set c'è sempre il nostro pesciolino rosso Boris}
 
 \manche{6}{images/1/griffin.png}
-{Sono un classico papà americano}
-{Ho deciso di aprire un ristorante di sushi}
-{Sta entrando un negro!}
+    {Sono un classico papà americano}
+    {Ho deciso di aprire un ristorante di sushi}
+    {Sta entrando un nero!}
+
+% ===============================================================
+% GIOCO 2: INDOVINA IL VIDEOGIOCO DALLE EMOJI
+% ===============================================================
+
+\gameTitle{Indovina il videogioco dalle emoji}
+
+\mancheEmoji{1}{images/2/RDD2.png}
+    {🔴}
+    {💀}
+    {🪽}
+
+\mancheEmoji{2}{images/2/ESS.png}
+{🐎}
+{⚔️}
+{💨}
+
+\mancheEmoji{3}{images/2/MI.png}
+{🤫}
+{🐒}
+{🏝️}
+
 \end{document}
+
