@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (MiKTeX 26.2) (format=lualatex 2026.11.27)  27 NOV 2026 21:49
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 26.2) (format=lualatex 2026.11.27)  28 NOV 2026 00:28
  restricted system commands enabled.
  file:line:error style messages enabled.
 **c:/Users/matte/Documents/Amichetti4shell/Amichetti4Shell.tex
@@ -1348,36 +1348,16 @@ Package luatex.def Info: images/1/matrix.png  used on input line 219.
 
 <./images/1/matrix.png>] [18
 
-]
-Underfull \hbox (badness 3977) in paragraph at lines 224--224
- []\TU/lmss/bx/n/12 Un’of-ferta come questa 
- []
-
-
-Underfull \hbox (badness 2503) in paragraph at lines 224--224
- \TU/lmss/bx/n/12 non si può di certo ri-fi-utare 
- []
-
-[19
+] [19
 
 ]
-Underfull \hbox (badness 3977) in paragraph at lines 224--224
- []\TU/lmss/bx/n/12 Un’of-ferta come questa 
+Underfull \hbox (badness 4108) in paragraph at lines 224--224
+ []\TU/lmss/bx/n/12 Per-ché sul set c’è sem- 
  []
 
 
-Underfull \hbox (badness 2503) in paragraph at lines 224--224
- \TU/lmss/bx/n/12 non si può di certo ri-fi-utare 
- []
-
-
-Underfull \hbox (badness 2495) in paragraph at lines 224--224
- []\TU/lmss/bx/n/12 Per-ché sul set c’è sem-pre il 
- []
-
-
-Underfull \hbox (badness 2189) in paragraph at lines 224--224
- \TU/lmss/bx/n/12 nos-tro pesci-olino rosso Boris 
+Underfull \hbox (badness 2197) in paragraph at lines 224--224
+ \TU/lmss/bx/n/12 pre il nos-tro pesci-olino rosso 
  []
 
 [20
@@ -1468,7 +1448,134 @@ Package luatex.def Info: images/2/MI.png  used on input line 250.
 (luatex.def)             Requested size: 163.41087pt x 217.66838pt.
  [38
 
-<./images/2/MI.png>]
+<./images/2/MI.png>] [39
+
+] [40
+
+] [41
+
+]
+<images/2/F.png, id=233, 1003.75pt x 1505.625pt>
+File: images/2/F.png Graphic file (type png)
+<use images/2/F.png>
+Package luatex.def Info: images/2/F.png  used on input line 256.
+(luatex.def)             Requested size: 145.10352pt x 217.65527pt.
+ [42
+
+<./images/2/F.png>] [43
+
+] [44
+
+] [45
+
+]
+<images/2/B.png, id=254, 897.3525pt x 843.15pt>
+File: images/2/B.png Graphic file (type png)
+<use images/2/B.png>
+Package luatex.def Info: images/2/B.png  used on input line 261.
+(luatex.def)             Requested size: 231.64935pt x 217.6571pt.
+ [46
+
+<./images/2/B.png>]
+[47
+
+] [48
+
+] [49
+
+]
+<images/2/I.png, id=275, 1015.795pt x 922.44624pt>
+File: images/2/I.png Graphic file (type png)
+<use images/2/I.png>
+Package luatex.def Info: images/2/I.png  used on input line 266.
+(luatex.def)             Requested size: 239.68834pt x 217.66164pt.
+ [50
+
+<./images/2/I.png>] [51
+
+] [52
+
+] [53
+
+]
+<images/2/MINECRAFT.png, id=297, 1244.65pt x 700.6175pt>
+File: images/2/MINECRAFT.png Graphic file (type png)
+<use images/2/MINECRAFT.png>
+Package luatex.def Info: images/2/MINECRAFT.png  used on input line 271.
+(luatex.def)             Requested size: 386.67316pt x 217.65956pt.
+ [54
+
+<./images/2/MINECRAFT.png>] [55
+
+] [56
+
+] [57
+
+]
+<images/2/MARIO.png, id=318, 1606.0pt x 803.0pt>
+File: images/2/MARIO.png Graphic file (type png)
+<use images/2/MARIO.png>
+Package luatex.def Info: images/2/MARIO.png  used on input line 277.
+(luatex.def)             Requested size: 386.94272pt x 193.47136pt.
+ [58
+
+<./images/2/MARIO.png>] [59
+
+] [60
+
+] [61
+
+]
+<images/2/S.png, id=340, 1458.44875pt x 1487.5575pt>
+File: images/2/S.png Graphic file (type png)
+<use images/2/S.png>
+Package luatex.def Info: images/2/S.png  used on input line 282.
+(luatex.def)             Requested size: 213.39464pt x 217.65372pt.
+ [62
+
+<./images/2/S.png>] [63
+
+] [64
+
+] [65
+
+]
+<images/2/DOOM.png, id=361, 256.96pt x 381.425pt>
+File: images/2/DOOM.png Graphic file (type png)
+<use images/2/DOOM.png>
+Package luatex.def Info: images/2/DOOM.png  used on input line 287.
+(luatex.def)             Requested size: 146.63731pt x 217.66476pt.
+ [66
+
+<./images/2/DOOM.png>] [67
+
+] [68
+
+] [69
+
+]
+<images/2/PL.png, id=382, 2007.5pt x 1003.75pt>
+File: images/2/PL.png Graphic file (type png)
+<use images/2/PL.png>
+Package luatex.def Info: images/2/PL.png  used on input line 292.
+(luatex.def)             Requested size: 386.94272pt x 193.47136pt.
+ [70
+
+<./images/2/PL.png>] [71
+
+] [72
+
+] [73
+
+]
+<example-image.pdf, id=404, 321.2pt x 240.9pt>
+File: example-image.pdf Graphic file (type pdf)
+<use example-image.pdf>
+Package luatex.def Info: example-image.pdf  used on input line 297.
+(luatex.def)             Requested size: 290.2291pt x 217.6718pt.
+ [74
+
+<C:/Users/matte/AppData/Local/Programs/MiKTeX/tex/latex/mwe/example-image.pdf>]
 \tf@nav=\write6
 
 \openout6 = Amichetti4Shell.nav
@@ -1478,7 +1585,7 @@ Package luatex.def Info: images/2/MI.png  used on input line 250.
 \tf@snm=\write8
 
 \openout8 = Amichetti4Shell.snm
-(./Amichetti4Shell.aux)
+ (./Amichetti4Shell.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -1488,21 +1595,21 @@ Package rerunfilecheck Info: File `Amichetti4Shell.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 28183 strings out of 475900
+ 28441 strings out of 475900
  100000,1144653 words of node,token memory allocated
- 1860 words of node memory still in use:
-   37 hlist, 6 vlist, 5 rule, 1 local_par, 55 glue, 5 kern, 10 penalty, 8 glyph,
+ 1867 words of node memory still in use:
+   37 hlist, 6 vlist, 5 rule, 1 local_par, 55 glue, 5 kern, 10 penalty, 9 glyph,
  89 attribute, 75 glue_spec, 89 attribute_list, 5 write, 1 save_pos, 26 pdf_lite
 ral, 6 pdf_colorstack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
-   avail lists: 2:443,3:291,4:89,5:53,6:14,7:1101,8:1,9:177,10:14,11:39
- 49874 multiletter control sequences out of 65536+600000
- 55 fonts using 67864863 bytes
+   avail lists: 2:443,3:291,4:89,5:53,6:14,7:1100,8:1,9:177,10:14,11:39
+ 50034 multiletter control sequences out of 65536+600000
+ 55 fonts using 67868863 bytes
  128i,7n,116p,430b,770s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/WINDOWS/Fonts/seguiemj.ttf><c:/users/matte/appdata/local/programs/miktex/fon
 ts/opentype/public/lm/lmsans10-bold.otf>
-Output written on Amichetti4Shell.pdf (38 pages, 36121121 bytes).
+Output written on Amichetti4Shell.pdf (74 pages, 49630845 bytes).
 
-PDF statistics: 236 PDF objects out of 1000 (max. 8388607)
- 77 named destinations out of 1000 (max. 1048576)
+PDF statistics: 439 PDF objects out of 1000 (max. 8388607)
+ 149 named destinations out of 1000 (max. 1048576)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
 
