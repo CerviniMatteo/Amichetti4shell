@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (MiKTeX 26.2) (format=lualatex 2026.11.27)  28 NOV 2026 13:26
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 26.2) (format=lualatex 2026.11.27)  28 NOV 2026 14:48
  restricted system commands enabled.
  file:line:error style messages enabled.
 **c:/Users/matte/Documents/Amichetti4shell/Amichetti4Shell.tex
@@ -1916,14 +1916,230 @@ Package luatex.def Info: images/2/PL.png  used on input line 332.
 ] [105
 
 ]
-<example-image.pdf, id=576, 321.2pt x 240.9pt>
-File: example-image.pdf Graphic file (type pdf)
-<use example-image.pdf>
-Package luatex.def Info: example-image.pdf  used on input line 337.
-(luatex.def)             Requested size: 290.2291pt x 217.6718pt.
+<images/2/H.png, id=576, 602.25pt x 903.375pt>
+File: images/2/H.png Graphic file (type png)
+<use images/2/H.png>
+Package luatex.def Info: images/2/H.png  used on input line 337.
+(luatex.def)             Requested size: 145.10352pt x 217.65527pt.
  [106
 
-<C:/Users/matte/AppData/Local/Programs/MiKTeX/tex/latex/mwe/example-image.pdf>]
+<./images/2/H.png>] [107
+
+] [108
+
+] [109
+
+] [110
+
+]
+<images/3/I.png, id=602, 1265.72874pt x 1808.7575pt>
+File: images/3/I.png Graphic file (type png)
+<use images/3/I.png>
+Package luatex.def Info: images/3/I.png  used on input line 343.
+(luatex.def)             Requested size: 152.30579pt x 217.64873pt.
+
+[111
+
+<./images/3/I.png>] [112
+
+] [113
+
+] [114
+
+]
+<images/3/L.png, id=624, 421.575pt x 602.25pt>
+File: images/3/L.png Graphic file (type png)
+<use images/3/L.png>
+Package luatex.def Info: images/3/L.png  used on input line 348.
+(luatex.def)             Requested size: 152.36511pt x 217.66446pt.
+ [115
+
+<./images/3/L.png>] [116
+
+]
+[117
+
+] [118
+
+]
+<images/3/H.png, id=645, 421.575pt x 602.25pt>
+File: images/3/H.png Graphic file (type png)
+<use images/3/H.png>
+Package luatex.def Info: images/3/H.png  used on input line 353.
+(luatex.def)             Requested size: 152.36511pt x 217.66446pt.
+ [119
+
+<./images/3/H.png>] [120
+
+] [121
+
+] [122
+
+]
+<images/3/C.png, id=667, 716.6775pt x 1003.75pt>
+File: images/3/C.png Graphic file (type png)
+<use images/3/C.png>
+Package luatex.def Info: images/3/C.png  used on input line 358.
+(luatex.def)             Requested size: 155.40587pt x 217.65527pt.
+ [123
+
+<./images/3/C.png>]
+[124
+
+] [125
+
+] [126
+
+]
+<images/3/A.png, id=688, 258.9675pt x 383.4325pt>
+File: images/3/A.png Graphic file (type png)
+<use images/3/A.png>
+Package luatex.def Info: images/3/A.png  used on input line 363.
+(luatex.def)             Requested size: 147.01236pt x 217.66948pt.
+ [127
+
+<./images/3/A.png>] [128
+
+]
+LaTeX Font Info:    Calculating math sizes for size <71.13188> on input line 36
+8.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <71.13188> not available
+(Font)              size <24.88> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <49.7921> not available
+(Font)              size <24.88> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <35.56593> not available
+(Font)              size <24.88> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <71.13188> not available
+(Font)              size <24.88> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <49.7921> not available
+(Font)              size <24.88> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <35.56593> not available
+(Font)              size <24.88> substituted on input line 368.
+
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <71.13188> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 368.
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <49.7921> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 368.
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <35.56593> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 368.
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <71.13188> not available
+(Font)              size <51.59> substituted on input line 368.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <49.7921> not available
+(Font)              size <51.59> substituted on input line 368.
+
+[129
+
+] [130
+
+]
+<images/3/S.png, id=710, 421.575pt x 624.3325pt>
+File: images/3/S.png Graphic file (type png)
+<use images/3/S.png>
+Package luatex.def Info: images/3/S.png  used on input line 368.
+(luatex.def)             Requested size: 146.9745pt x 217.66226pt.
+ [131
+
+<./images/3/S.png>] [132
+
+] [133
+
+] [134
+
+]
+<images/3/G.png, id=732, 1398.22375pt x 2055.68pt>
+File: images/3/G.png Graphic file (type png)
+<use images/3/G.png>
+Package luatex.def Info: images/3/G.png  used on input line 373.
+(luatex.def)             Requested size: 148.0446pt x 217.65637pt.
+ [135
+
+<./images/3/G.png>]
+[136
+
+] [137
+
+] [138
+
+]
+<images/3/N.png, id=753, 384.43625pt x 523.9575pt>
+File: images/3/N.png Graphic file (type png)
+<use images/3/N.png>
+Package luatex.def Info: images/3/N.png  used on input line 378.
+(luatex.def)             Requested size: 159.70232pt x 217.66217pt.
+ [139
+
+<./images/3/N.png>] [140
+
+] [141
+
+] [142
+
+]
+<images/3/GR.png, id=775, 2007.5pt x 3011.25pt>
+File: images/3/GR.png Graphic file (type png)
+<use images/3/GR.png>
+Package luatex.def Info: images/3/GR.png  used on input line 384.
+(luatex.def)             Requested size: 145.10352pt x 217.65527pt.
+ [143
+
+<./images/3/GR.png>] [144
+
+] [145
+
+] [146
+
+]
+<images/3/SJ.png, id=796, 733.74126pt x 1003.75pt>
+File: images/3/SJ.png Graphic file (type png)
+<use images/3/SJ.png>
+Package luatex.def Info: images/3/SJ.png  used on input line 390.
+(luatex.def)             Requested size: 159.106pt x 217.65527pt.
+ [147
+
+<./images/3/SJ.png>] [148
+
+] [149
+
+] [150
+
+]
+<images/3/U.png, id=817, 752.8125pt x 1003.75pt>
+File: images/3/U.png Graphic file (type png)
+<use images/3/U.png>
+Package luatex.def Info: images/3/U.png  used on input line 395.
+(luatex.def)             Requested size: 163.24146pt x 217.65527pt.
+ [151
+
+<./images/3/U.png>] [152
+
+] [153
+
+] [154
+
+]
+<images/3/P.png, id=839, 1927.2pt x 2569.6pt>
+File: images/3/P.png Graphic file (type png)
+<use images/3/P.png>
+Package luatex.def Info: images/3/P.png  used on input line 400.
+(luatex.def)             Requested size: 163.2364pt x 217.64853pt.
+ [155
+
+<./images/3/P.png>]
 \tf@nav=\write6
 
 \openout6 = Amichetti4Shell.nav
@@ -1938,27 +2154,33 @@ Package luatex.def Info: example-image.pdf  used on input line 337.
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
+
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 46.25188pt have occurred.
+
 Package rerunfilecheck Info: File `Amichetti4Shell.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
 )
 
 Here is how much of LuaTeX's memory you used:
- 28683 strings out of 475900
+ 29054 strings out of 475900
  100000,1144653 words of node,token memory allocated
- 1867 words of node memory still in use:
+ 1871 words of node memory still in use:
    37 hlist, 6 vlist, 5 rule, 1 local_par, 55 glue, 5 kern, 10 penalty, 9 glyph,
- 89 attribute, 75 glue_spec, 89 attribute_list, 5 write, 1 save_pos, 26 pdf_lite
+ 90 attribute, 75 glue_spec, 90 attribute_list, 5 write, 1 save_pos, 26 pdf_lite
 ral, 6 pdf_colorstack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
-   avail lists: 2:447,3:294,4:89,5:59,6:14,7:1196,8:2,9:177,10:16,11:57
- 50188 multiletter control sequences out of 65536+600000
- 63 fonts using 68504743 bytes
+   avail lists: 2:445,3:294,4:89,5:59,6:14,7:1196,8:2,9:177,10:16,11:57
+ 50424 multiletter control sequences out of 65536+600000
+ 84 fonts using 70374543 bytes
  128i,8n,116p,430b,770s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/WINDOWS/Fonts/seguiemj.ttf><c:/users/matte/appdata/local/programs/miktex/fon
 ts/opentype/public/lm/lmsans10-bold.otf><C:/Users/matte/AppData/Local/Programs/M
-iKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb>
-Output written on Amichetti4Shell.pdf (106 pages, 67138579 bytes).
+iKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/matte/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb>
+Output written on Amichetti4Shell.pdf (155 pages, 92324226 bytes).
 
-PDF statistics: 618 PDF objects out of 1000 (max. 8388607)
- 213 named destinations out of 1000 (max. 1048576)
+PDF statistics: 879 PDF objects out of 1000 (max. 8388607)
+ 311 named destinations out of 1000 (max. 1048576)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
 
